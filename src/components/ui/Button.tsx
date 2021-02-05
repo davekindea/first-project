@@ -6,6 +6,8 @@ interface ButtonProps {
   variant?: 'primary' | 'secondary';
 }
 
+// Updated export
+
 export function Button({ children, onClick, variant = 'primary' }: ButtonProps) {
   return (
     <button onClick={onClick} className={`btn btn-${variant}`}>
