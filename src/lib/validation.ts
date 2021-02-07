@@ -7,3 +7,6 @@ export function validateEmail(email: string): boolean {
 export function validatePhone(phone: string): boolean {
   return /^\+?[\d\s-()]+$/.test(phone);
 }
+
+
+// Updated: 2025-11-24
