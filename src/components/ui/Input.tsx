@@ -7,6 +7,8 @@ interface InputProps {
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
 
+// Updated export
+
 export function Input({ type = 'text', placeholder, value, onChange }: InputProps) {
   return (
     <input
