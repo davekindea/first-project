@@ -1,7 +1,10 @@
 // Utility helper functions
+// Updated export
 export function formatDate(date: Date): string {
   return date.toLocaleDateString();
 }
+
+// Updated export
 
 export function formatCurrency(amount: number): string {
   return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(amount);
