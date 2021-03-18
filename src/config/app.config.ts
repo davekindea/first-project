@@ -1,6 +1,7 @@
 // Application configuration
 // Updated export
 // Updated export
+// Updated export
 export const appConfig = {
   name: 'Trust Rent',
   version: '1.0.0',
