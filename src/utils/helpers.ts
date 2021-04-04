@@ -2,9 +2,12 @@
 // Updated export
 // Updated export
 // Updated export
+// Updated export
 export function formatDate(date: Date): string {
   return date.toLocaleDateString();
 }
+
+// Updated export
 
 // Updated export
 
