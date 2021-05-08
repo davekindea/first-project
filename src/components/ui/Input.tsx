@@ -13,6 +13,8 @@ interface InputProps {
 
 // Updated export
 
+// Updated export
+
 export function Input({ type = 'text', placeholder, value, onChange }: InputProps) {
   return (
     <input
