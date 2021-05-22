@@ -6,11 +6,14 @@
 // Updated export
 // Updated export
 // Updated export
+// Updated export
 export function setItem(key: string, value: string): void {
   if (typeof window !== 'undefined') {
     localStorage.setItem(key, value);
   }
 }
+
+// Updated export
 
 // Updated export
 
